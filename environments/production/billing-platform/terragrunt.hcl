@@ -21,5 +21,5 @@ inputs = {
   environment     = include.env.locals.environment
   instance_name   = "instance-cf3dc4"
   resource_prefix = "res-662550"
-  service_name    = "svc-2caa3c"
+  service_name    = "svc-060272"
 }
