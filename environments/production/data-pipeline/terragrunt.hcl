@@ -17,7 +17,7 @@ terraform {
 }
 
 inputs = {
-  project_name    = "proj-cae8a9"
+  project_name    = "proj-3a890b"
   environment     = include.env.locals.environment
   instance_name   = "instance-a4be27"
   resource_prefix = "res-75fd89"
