@@ -20,6 +20,6 @@ inputs = {
   project_name    = "proj-23cbb3"
   environment     = include.env.locals.environment
   instance_name   = "instance-8690ba"
-  resource_prefix = "res-db9721"
+  resource_prefix = "res-711bbb"
   service_name    = "svc-494097"
 }
