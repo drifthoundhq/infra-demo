@@ -19,7 +19,7 @@ terraform {
 inputs = {
   project_name    = "proj-2296f8"
   environment     = include.env.locals.environment
-  instance_name   = "instance-8690ba"
+  instance_name   = "instance-3ff582"
   resource_prefix = "res-711bbb"
   service_name    = "svc-494097"
 }
